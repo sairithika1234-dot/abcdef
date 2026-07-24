@@ -1,62 +1,27 @@
 <html>
     <head>
-         <style>
-            div{
-                width:200px;
-                height:200px;
-                border:blue 2px;
-                background-color:skyblue;
-                text-align: center;
-            }
-            
-         </style>
+         <title>document</title>
     </head>
     <body>
-        <h2>Mouse event</h2>
-        <div id="box">
-            <p id="para">Event details</p>
-        </div>
-        
         <script>
-            Box=document.getElementById("box")
-            output=document.getElementById("para")
-
-            Box.addEventListener("mouseenter",()=>{
-                output.textContent="Mouse entered"
-                console.log("mouse entered")
-            })
-
-            Box.addEventListener("mouseleave",()=>{
-                output.textContent="Mouse left"
-                console.log("mouse left")
-            })
-
-            Box.addEventListener("click",()=>{
-                output.textContent="Mouse click"
-                console.log("mouse click")
-            })
-
-            Box.addEventListener("dblclick",()=>{
-                output.textContent="Mouse dblclick"
-                console.log("mouse dblclick")
-            })
-
-            Box.addEventListener("mouse down",()=>{  // click a mouse and not release
-                output.textContent="Mouse down"
-                console.log("mouse down")
-            })
-
-            Box.addEventListener("mouse up",()=>{    // when a mouse is released 
-                output.textContent="Mouse up"
-                console.log("mouse up")
-            })
-
-            Box.addEventListener("mouse move",()=>{    // when a mouse is released 
-                output.textContent="Mouse move"
-                console.log("mouse move")
-            })
-
+                class Abs{
+                    web(){
+                        console.log("these are web technologies");
+                    }
+                    html(){
+                        console.log("hyper text markup language");
+                    }
+                    css(){
+                        console.log("cascading style sheet");
+                    }
+                    js(){
+                        console.log("javascript");
+                    }
+                }
+                user=new Abs()
+                user.web()
         </script>
+
     </body>
     
 </html>
